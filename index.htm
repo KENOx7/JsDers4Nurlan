@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <div>
+        <h1>Cüt vəya Tək ədəd</h1>
+        <input type="number" id="ct" />
+        <button onclick="cte()">Ok</button>
+        <h1 id="ok1"></h1>
+    </div>
+
+    <div>
+        <h1>Yaş yoxlama</h1>
+        <input type="number" id="yas" />
+        <button onclick="age()">Ok</button>
+        <h1 id="ok2"></h1>
+    </div>
+
+    <div>
+        <h1>Bal sistemi</h1>
+        <input type="number" id="bal" />
+        <button onclick="res()">Ok</button>
+        <h1 id="ok3"></h1>
+    </div>
+    
+    <script>
+        const ct = document.getElementById('ct')
+        const ok1 = document.getElementById('ok1')
+        const yas = document.getElementById('yas')
+        const ok2 = document.getElementById('ok2')
+        const bal = document.getElementById('bal')
+        const ok3 = document.getElementById('ok3')
+        
+        function cte() {
+            if(ct.value%2==0){
+                ok1.innerHTML='Cüt ədəd'
+            }else{
+                ok1.innerHTML='Tək ədəd'
+            }
+        }
+
+        function age() {
+            if(yas.value>=0 && yas.value<18){
+                ok2.innerHTML='Sən uşaqsan'
+            }else if(yas.value>=18 && yas.value<25){
+                ok2.innerHTML='Sən Gəncsən'
+            }else if(yas.value>=25){
+                ok2.innerHTML='Sən Yaşlısan'
+            }else{
+                ok2.innerHTML='Yaşınızı düzgün yazın'
+            }
+        }
+
+        function res() {
+            if(bal.value<=100 && bal.value>=91){
+                ok3.innerHTML=`Balınız ${bal.value} (A)`
+            }else if(bal.value<=90 && bal.value>=81){
+                ok3.innerHTML=`Balınız ${bal.value} (B)`
+            }else if(bal.value<=80 && bal.value>=71){
+                ok3.innerHTML=`Balınız ${bal.value} (C)`
+            }else if(bal.value<=70 && bal.value>=61){
+                ok3.innerHTML=`Balınız ${bal.value} (D)`
+            }else if(bal.value<=60 && bal.value>=51){
+                ok3.innerHTML=`Balınız ${bal.value} (E)`
+            }else if(bal.value<=50 && bal.value>=0){
+                ok3.innerHTML=`Balınız ${bal.value} (F)`
+            }else{
+                ok3.innerHTML='Zəhmət olmasa Balınızı düzgün girin!'
+            }
+        }
+        
+
+    </script>
+</body>
+</html>
